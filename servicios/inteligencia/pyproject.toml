@@ -12,7 +12,7 @@ dependencies = [
     # El unico camino por el que este servicio ve el catalogo y la identidad.
     # No puede importar sus paquetes ni leer sus bases (invariantes 1 y 3),
     # asi que un cliente HTTP no es una comodidad: es la frontera.
-    "httpx>=0.27",
+    "httpx>=0.29.0",
     # OE4: el optimizador de la tesis. NSGA-II sobre pymoo produce el frente de
     # Pareto de verdad que sostiene los resultados de hipervolumen; la
     # heuristica de `elegir_por_perfil` fue el andamio para que el ciclo
