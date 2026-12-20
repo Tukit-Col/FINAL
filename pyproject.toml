@@ -26,7 +26,7 @@ dev = [
     "pytest-asyncio>=1.5.0",
     # Medir cobertura por servicio (`--cov=tukit_<svc>`); sin umbral de falla.
     "pytest-cov>=5.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     # Estos dos son extras opcionales de `tukit-comun` (ver su pyproject), pero
     # en desarrollo se quieren siempre: sin ellos `make bd-migrar` falla justo
     # despues de `make preparar`, y el mensaje habla de un modulo que falta en
@@ -43,7 +43,7 @@ dev = [
     # -todo lo que toca la BD async- moria con "the greenlet library is
     # required". Fijarlo aqui lo mantiene puesto entre `uv sync`.
     "greenlet>=3.0",
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
 ]
 
 [tool.pytest.ini_options]
