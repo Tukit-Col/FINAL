@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Casos, PQRS, notificaciones, auditoria y telemetria. Solo anexar. Incluye el repartidor de la bandeja de salida."
 requires-python = ">=3.12"
 dependencies = [
-    "sqlalchemy>=2.0",
+    "sqlalchemy>=2.1.10",
     "pydantic>=2.9",
     "tukit-comun",
     "fastapi>=0.115",

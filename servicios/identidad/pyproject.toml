@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Personas, tenencia y autorizacion. Frontera de cumplimiento de datos de menores."
 requires-python = ">=3.12"
 dependencies = [
-    "sqlalchemy>=2.0",
+    "sqlalchemy>=2.1.10",
     "pydantic>=2.9",
     "tukit-comun",
     # Windows no trae la base de zonas horarias que usa ZoneInfo.
